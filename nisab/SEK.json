@@ -1,29 +1,29 @@
 {
   "meta": {
-    "updated_at": "2026-12-01T14:04:32.393Z",
+    "updated_at": "2026-12-01T22:01:30.377Z",
     "currency": "SEK",
     "pegged_to_usd": false
   },
   "nisab": {
     "hanafi": {
       "label": "Hanafi",
-      "gold": 102304.61,
-      "silver": 8609.08
+      "gold": 101366.8,
+      "silver": 8492.78
     },
     "maliki": {
       "label": "Maliki",
-      "gold": 102304.61,
-      "silver": 8609.08
+      "gold": 101366.8,
+      "silver": 8492.78
     },
     "shafii": {
       "label": "Shafi'i",
-      "gold": 102304.61,
-      "silver": 8609.08
+      "gold": 101366.8,
+      "silver": 8492.78
     },
     "hanbali": {
       "label": "Hanbali",
-      "gold": 102304.61,
-      "silver": 8609.08
+      "gold": 101366.8,
+      "silver": 8492.78
     }
   }
 }
