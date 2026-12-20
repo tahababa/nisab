@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-20T03:31:28.453Z",
+    "updated_at": "2026-12-20T09:48:23.072Z",
     "currency": "PKR",
     "pegged_to_usd": false
   },
@@ -8,22 +8,22 @@
     "hanafi": {
       "label": "Hanafi",
       "gold": 2760656,
-      "silver": 225570
+      "silver": 225440
     },
     "maliki": {
       "label": "Maliki",
       "gold": 2760656,
-      "silver": 225570
+      "silver": 225440
     },
     "shafii": {
       "label": "Shafi'i",
       "gold": 2760656,
-      "silver": 225570
+      "silver": 225440
     },
     "hanbali": {
       "label": "Hanbali",
       "gold": 2760656,
-      "silver": 225570
+      "silver": 225440
     }
   }
 }
