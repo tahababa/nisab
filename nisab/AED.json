@@ -1,29 +1,29 @@
 {
   "meta": {
-    "updated_at": "2026-12-29T05:49:18.389Z",
+    "updated_at": "2026-12-29T11:48:21.119Z",
     "currency": "AED",
     "pegged_to_usd": true
   },
   "nisab": {
     "hanafi": {
       "label": "Hanafi",
-      "gold": 36257.66,
-      "silver": 2978.33
+      "gold": 36055.83,
+      "silver": 2992.39
     },
     "maliki": {
       "label": "Maliki",
-      "gold": 36257.66,
-      "silver": 2978.33
+      "gold": 36055.83,
+      "silver": 2992.39
     },
     "shafii": {
       "label": "Shafi'i",
-      "gold": 36257.66,
-      "silver": 2978.33
+      "gold": 36055.83,
+      "silver": 2992.39
     },
     "hanbali": {
       "label": "Hanbali",
-      "gold": 36257.66,
-      "silver": 2978.33
+      "gold": 36055.83,
+      "silver": 2992.39
     }
   }
 }
