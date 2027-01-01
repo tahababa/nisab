@@ -1,29 +1,29 @@
 {
   "meta": {
-    "updated_at": "2027-01-01T19:28:10.344Z",
+    "updated_at": "2027-01-01T21:58:22.129Z",
     "currency": "TND",
     "pegged_to_usd": false
   },
   "nisab": {
     "hanafi": {
       "label": "Hanafi",
-      "gold": 30662.86,
-      "silver": 2539.54
+      "gold": 30626.9,
+      "silver": 2536.57
     },
     "maliki": {
       "label": "Maliki",
-      "gold": 30662.86,
-      "silver": 2539.54
+      "gold": 30626.9,
+      "silver": 2536.57
     },
     "shafii": {
       "label": "Shafi'i",
-      "gold": 30662.86,
-      "silver": 2539.54
+      "gold": 30626.9,
+      "silver": 2536.57
     },
     "hanbali": {
       "label": "Hanbali",
-      "gold": 30662.86,
-      "silver": 2539.54
+      "gold": 30626.9,
+      "silver": 2536.57
     }
   }
 }
